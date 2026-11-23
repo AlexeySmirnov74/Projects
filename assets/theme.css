@@ -643,6 +643,9 @@ input:focus-visible {
 .flipper-image img {
   object-position: center 61%;
 }
+.echoear-image img {
+  object-position: center 42%;
+}
 .gpu-image {
   background: #12161c;
 }
@@ -1425,7 +1428,7 @@ input:focus-visible {
     display: block;
   }
   .project-card,
-  .project-card:last-child,
+  .project-card:last-child:nth-child(odd),
   .project-grid.is-filtered .project-card:last-child:nth-child(odd) {
     display: flex;
     margin-bottom: 23px;

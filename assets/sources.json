@@ -7,6 +7,16 @@
   },
   "images": [
     {
+      "file": "assets/images/echoear-device.webp",
+      "repository": "AlexeySmirnov74/EchoEar-ChatGPT-YandexApi",
+      "source": "https://github.com/AlexeySmirnov74/EchoEar-ChatGPT-YandexApi/blob/main/docs/images/echoear-photo.jpg",
+      "description": "Original photograph of the EchoEar-2ST speaker displaying a searched image on its round screen.",
+      "processing": "WebP quality 89; original dimensions preserved.",
+      "width": 960,
+      "height": 1280,
+      "bytes": 101454
+    },
+    {
       "file": "assets/images/get-copy-paste-back.webp",
       "repository": "AlexeySmirnov74/get-copy-paste-back",
       "source": "https://github.com/AlexeySmirnov74/get-copy-paste-back/blob/main/screenshots/sc2.png",
