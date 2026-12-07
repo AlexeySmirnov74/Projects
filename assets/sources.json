@@ -7,6 +7,16 @@
   },
   "images": [
     {
+      "file": "assets/images/bankml-preview.webp",
+      "repository": "AlexeySmirnov74/BankML",
+      "source": "https://bankml.ru/",
+      "description": "Screenshot of the public BankML homepage showing its banking AI project guide.",
+      "processing": "Browser capture at 1600 × 1000 on 2026-12-07; lossless WebP.",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 136684
+    },
+    {
       "file": "assets/images/echoear-device.webp",
       "repository": "AlexeySmirnov74/EchoEar-ChatGPT-YandexApi",
       "source": "https://github.com/AlexeySmirnov74/EchoEar-ChatGPT-YandexApi/blob/main/docs/images/echoear-photo.jpg",

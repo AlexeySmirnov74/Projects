@@ -646,6 +646,9 @@ input:focus-visible {
 .echoear-image img {
   object-position: center 42%;
 }
+.bankml-image img {
+  object-position: center 25%;
+}
 .gpu-image {
   background: #12161c;
 }
@@ -813,6 +816,12 @@ input:focus-visible {
   font-family: var(--mono);
   font-size: 0.875rem;
   color: #8eafb8;
+}
+.project-links > .project-source {
+  font-family: var(--mono);
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #9eb7bd;
 }
 .catalog-footnote {
   display: flex;
